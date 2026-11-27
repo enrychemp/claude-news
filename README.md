@@ -7,3 +7,32 @@ Aggiornata automaticamente ogni mattina. Un file per giorno, organizzato per mes
 ## Indice
 
 <!-- INDICE: le voci vengono aggiunte automaticamente, dalla più recente -->
+### 2026-11
+
+- [25 novembre 2026](2026-11/2026-11-25.md)
+- [24 novembre 2026](2026-11/2026-11-24.md)
+- [23 novembre 2026](2026-11/2026-11-23.md)
+- [20 novembre 2026](2026-11/2026-11-20.md)
+- [19 novembre 2026](2026-11/2026-11-19.md)
+- [18 novembre 2026](2026-11/2026-11-18.md)
+- [17 novembre 2026](2026-11/2026-11-17.md)
+- [16 novembre 2026](2026-11/2026-11-16.md)
+- [13 novembre 2026](2026-11/2026-11-13.md)
+- [12 novembre 2026](2026-11/2026-11-12.md)
+- [10 novembre 2026](2026-11/2026-11-10.md)
+- [9 novembre 2026](2026-11/2026-11-09.md)
+- [6 novembre 2026](2026-11/2026-11-06.md)
+- [5 novembre 2026](2026-11/2026-11-05.md)
+- [4 novembre 2026](2026-11/2026-11-04.md)
+- [3 novembre 2026](2026-11/2026-11-03.md)
+- [2 novembre 2026](2026-11/2026-11-02.md)
+
+### 2026-10
+
+- [31 ottobre 2026](2026-10/2026-10-31.md)
+- [30 ottobre 2026](2026-10/2026-10-30.md)
+- [29 ottobre 2026](2026-10/2026-10-29.md)
+- [28 ottobre 2026](2026-10/2026-10-28.md)
+
+> Lo storico dal 28 ottobre al 26 novembre 2026 è stato ricostruito a posteriori dai changelog ufficiali su GitHub (Claude Code, SDK, Agent SDK, skills, cookbooks) e da anthropic.com/news. Le release notes di support.claude.com e platform.claude.com non sono state consultate per quel periodo.
+
