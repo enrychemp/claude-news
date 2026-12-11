@@ -9,6 +9,7 @@ Aggiornata automaticamente ogni mattina. Un file per giorno, organizzato per mes
 <!-- INDICE: le voci vengono aggiunte automaticamente, dalla più recente -->
 ### 2026-12
 
+- [11 dicembre 2026](2026-12/2026-12-11.md)
 - [10 dicembre 2026](2026-12/2026-12-10.md)
 - [9 dicembre 2026](2026-12/2026-12-09.md)
 - [8 dicembre 2026](2026-12/2026-12-08.md)
